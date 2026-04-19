@@ -6,6 +6,11 @@
     <title>Smile Dental Clinic</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
+<a href="tel:8050XXXXXX" class="call-btn">
+    📞 Call Now
+</a>
+
 <body>
 
 <!-- 🔥 MOVING TOP BAR -->
@@ -27,6 +32,7 @@
     </nav>
 </header>
 
+
 <!-- HERO -->
 <section class="hero">
     <h1>Your Smile, Our Priority 😊</h1>
@@ -46,6 +52,14 @@
     </div>
 </section>
 
+<section>
+    <h2>Clinic Timings</h2>
+    <p>Mon - Sat: 10:00 AM - 8:00 PM</p>
+    <p>Sunday: Closed</p>
+</section>
+
+
+
 <!-- SERVICES -->
 <section id="services">
     <h2>Our Services</h2>
@@ -61,6 +75,7 @@
     </div>
 </div>
 <!-- SERVICES -->
+ 
 <section id="services">
     <div class="services">
         <div class="card">🦷 Cleaning</div>
@@ -71,14 +86,53 @@
 </section>
 </section>
 
+<section id="testimonials">
+    <h2>What Our Patients Say</h2>
+    <div class="testimonials">
+        <div class="testimonial">
+            ⭐⭐⭐⭐⭐
+            <p>Excellent treatment and very friendly doctor. Highly recommended!</p>
+            <h4>- Rahul</h4>
+        </div>
+        <div class="testimonial">
+            ⭐⭐⭐⭐⭐
+            <p>Pain-free root canal experience. Clean clinic and professional staff.</p>
+            <h4>- Priya</h4>
+        </div>
+        <div class="testimonial">
+            ⭐⭐⭐⭐⭐
+            <p>Very satisfied with teeth whitening results. Great service!</p>
+            <h4>- Ankit</h4>
+        </div>
+    </div>
+</section>
+
 <!-- APPOINTMENT -->
 <section id="appointment">
     <h2>Book Appointment</h2>
     <form id="appointmentForm">
+
         <input type="text" id="name" placeholder="Your Name" required>
         <input type="tel" id="phone" placeholder="Phone Number" required>
+
+        <!-- DATE -->
+        <label>Select Date:</label>
         <input type="date" id="date" required>
-        <button type="submit">Book Now</button>
+
+        <!-- TIME SLOT -->
+        <label>Select Time:</label>
+        <select id="time" required>
+            <option value="">-- Choose Time --</option>
+            <option>10:00 AM</option>
+            <option>11:00 AM</option>
+            <option>12:00 PM</option>
+            <option>2:00 PM</option>
+            <option>3:00 PM</option>
+            <option>4:00 PM</option>
+            <option>6:00 PM</option>
+        </select>
+
+        <button type="submit">Book Appointment</button>
     </form>
 </section>
 
@@ -105,6 +159,12 @@
 </a>
 
 <script src="script.js"></script>
+
+
+<footer style="text-align:center; padding:20px; background:#0077b6; color:white;">
+    <p>© 2026 Smile Dental Clinic | All Rights Reserved</p>
+    <p>📍 Bangalore | 📞 8050XXXXXX</p>
+</footer>
 
 </body>
 </html>
